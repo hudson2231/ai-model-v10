@@ -6,7 +6,7 @@ from cog import BasePredictor, Input, Path
 import warnings
 warnings.filterwarnings('ignore')
 
-print("🚨 ULTIMATE PERFECT VERSION 9.0 - SHADOW-RESISTANT PROFESSIONAL LINE ART!")
+print("🚨 ULTIMATE PERFECT VERSION 10 - SHADOW-RESISTANT PROFESSIONAL LINE ART!")
 
 
 class UltimateLineArtProcessor:
